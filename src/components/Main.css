@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("../assets/roboto-regular.woff");
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  font-family: "Roboto", "Times New Roman", Times, serif;
+}
